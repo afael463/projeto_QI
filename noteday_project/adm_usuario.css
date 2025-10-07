@@ -1,0 +1,107 @@
+  
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0a74da, #e8f1ff);
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        h1 {
+            text-align: center;
+            color: #ffffff;
+            margin-top: 40px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+        }
+
+        /* ====== CONTAINER ====== */
+        .table-container {
+            width: 90%;
+            max-width: 900px;
+            margin: 50px auto;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            padding: 20px;
+        }
+
+        /* ====== TABELA ====== */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        thead {
+            background-color: #0a74da;
+            color: #fff;
+        }
+
+        th, td {
+            padding: 14px 16px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        tr:hover {
+            background-color: #f1f7ff;
+            transition: 0.3s;
+        }
+
+        th {
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 14px;
+        }
+
+        td {
+            font-size: 15px;
+        }
+
+        /* ====== STATUS BADGE ====== */
+        .status {
+            display: inline-block;
+            padding: 5px 10px;
+            border-radius: 8px;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        .ativo {
+            background-color: #28a745;
+        }
+
+        .inativo {
+            background-color: #dc3545;
+        }
+
+        /* ====== RESPONSIVIDADE ====== */
+        @media (max-width: 600px) {
+            table, thead, tbody, th, td, tr {
+                display: block;
+            }
+
+            tr {
+                margin-bottom: 20px;
+                background: #f9fbff;
+                border-radius: 10px;
+                padding: 10px;
+            }
+
+            th {
+                display: none;
+            }
+
+            td {
+                border: none;
+                padding: 8px 0;
+            }
+
+            td::before {
+                content: attr(data-label);
+                font-weight: bold;
+                display: block;
+                color: #0a74da;
+            }
+        }
+
